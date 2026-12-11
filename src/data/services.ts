@@ -58,7 +58,6 @@ export const needKeys = [
   "admin_facilitation",
   "tax",
   "visit",
-  "application",
   "other",
 ] as const;
 

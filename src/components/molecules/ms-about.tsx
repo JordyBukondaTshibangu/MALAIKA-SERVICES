@@ -16,12 +16,12 @@ export function AboutStory() {
       </Reveal>
       <Reveal delay={0.1} className="relative">
         <Image
-          src="/assets/about-us-gallery-1.jpg"
+          src="/assets/malaika-reception.jpg"
           alt={t("image_alt")}
           width={1920}
-          height={1280}
-          sizes="(min-width: 1024px) 35vw, 100vw"
-          className="aspect-[5/4] w-full rounded-[2rem] object-cover"
+          height={1278}
+          sizes="(min-width: 1024px) 40vw, 100vw"
+          className="aspect-[3/2] w-full rounded-[2rem] object-cover"
         />
         <div aria-hidden className="absolute -bottom-5 -left-5 -z-10 size-36 rounded-[2rem] bg-sky/20" />
       </Reveal>
