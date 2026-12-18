@@ -12,12 +12,12 @@ export default function Intro() {
       <Reveal className="relative order-2 lg:order-1">
         <div className="relative overflow-hidden rounded-[2rem]">
           <Image
-            src="/assets/get-in-touch.webp"
+            src="/assets/malaika-equipe.jpg"
             alt={t("image_alt")}
-            width={1920}
-            height={1092}
+            width={1068}
+            height={1600}
             sizes="(min-width: 1024px) 40vw, 100vw"
-            className="aspect-[4/3] w-full object-cover"
+            className="aspect-[4/5] w-full object-cover object-[center_35%]"
           />
         </div>
         <div aria-hidden className="absolute -bottom-3 -right-3 -z-10 size-32 md:-bottom-5 md:-right-5 md:size-40 rounded-[2rem] bg-leaf/25" />

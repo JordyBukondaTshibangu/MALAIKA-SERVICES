@@ -56,7 +56,7 @@
       "description": "Recruter, établir les contrats, gérer la paie et suivre les obligations sociales exigent du temps, de la méthode et des compétences adaptées. Malaïka Services propose aux entreprises un accompagnement modulable pour externaliser tout ou partie de ces fonctions.",
       "description_2": "De l’analyse du besoin au suivi des collaborateurs, nous privilégions une relation accessible, des procédures claires et une information transparente, afin que chaque client puisse avancer avec une meilleure visibilité.",
       "link": "Qui sommes-nous ?",
-      "image_alt": "Une équipe en réunion de travail"
+      "image_alt": "L’équipe Malaïka Services dans ses bureaux à Kinshasa"
     },
     "hr": {
       "title": "Une solution RH adaptée à votre organisation",
@@ -173,7 +173,13 @@
     "visit_title": "Venez voir nos espaces",
     "visit_description": "Prenez rendez-vous pour une visite ou demandez les conditions applicables au coworking, aux bureaux privés, à la location de salle et à la domiciliation.",
     "visit_cta": "Demander un rendez-vous",
-    "image_alt": "Postes de travail de l’espace de coworking Malaïka Services"
+    "image_alt": "Postes de travail de l’espace de coworking Malaïka Services",
+    "gallery": {
+      "meeting": "Salle de réunion",
+      "office": "Bureau privé équipé",
+      "lockers": "Casiers sécurisés",
+      "title": "Aperçu de nos espaces"
+    }
   },
   "Audiences": {
     "title": "Ceux que nous accompagnons",
@@ -236,7 +242,8 @@
       "adaptability": {
         "title": "Adaptabilité",
         "description": "Recrutement ponctuel, placement, mise à disposition ou externalisation administrative : la formule est définie selon la situation de l’entreprise et le périmètre convenu."
-      }
+      },
+      "image_alt": "Une conseillère RH de Malaïka Services à son bureau"
     },
     "team": {
       "title": "Équipe dirigeante",

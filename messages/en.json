@@ -56,7 +56,7 @@
       "description": "Recruiting, drawing up contracts, running payroll and keeping up with social obligations take time, method and the right skills. Malaïka Services offers businesses flexible support to outsource some or all of these functions.",
       "description_2": "From analysing the need to following up with employees, we favour an accessible relationship, clear procedures and transparent information, so every client can move forward with better visibility.",
       "link": "Who we are",
-      "image_alt": "A team in a working meeting"
+      "image_alt": "The Malaïka Services team at its Kinshasa office"
     },
     "hr": {
       "title": "An HR solution that fits your organisation",
@@ -173,7 +173,13 @@
     "visit_title": "Come and see our spaces",
     "visit_description": "Book a visit or ask for the terms for coworking, private offices, room rental and domiciliation.",
     "visit_cta": "Request an appointment",
-    "image_alt": "Workstations in the Malaïka Services coworking space"
+    "image_alt": "Workstations in the Malaïka Services coworking space",
+    "gallery": {
+      "meeting": "Meeting room",
+      "office": "Equipped private office",
+      "lockers": "Secure lockers",
+      "title": "A look at our spaces"
+    }
   },
   "Audiences": {
     "title": "Who we work with",
@@ -236,7 +242,8 @@
       "adaptability": {
         "title": "Adaptability",
         "description": "One-off recruitment, placement, secondment or administrative outsourcing: the formula is set according to the company’s situation and the agreed scope."
-      }
+      },
+      "image_alt": "A Malaïka Services HR advisor at her desk"
     },
     "team": {
       "title": "Leadership team",

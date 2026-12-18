@@ -72,6 +72,28 @@ export default function Spaces({ detailed = false }: Props) {
           ))}
         </RevealGroup>
 
+        <h3 className="sr-only">{t("gallery.title")}</h3>
+        <RevealGroup className="mt-6 grid gap-5 md:grid-cols-[1.6fr_1fr]">
+          {[
+            { src: "/assets/malaika-salle-reunion.jpg", w: 1600, h: 1065, key: "meeting", cls: "aspect-[3/2]" },
+            { src: "/assets/malaika-casiers.jpg", w: 1207, h: 1600, key: "lockers", cls: "aspect-[4/5] md:row-span-2 md:aspect-auto md:h-full" },
+            { src: "/assets/malaika-bureau-prive.jpg", w: 1600, h: 1065, key: "office", cls: "aspect-[3/2]" },
+          ].map((img) => (
+            <RevealItem key={img.key} className={`group relative overflow-hidden rounded-[2rem] ${img.cls.includes("row-span") ? "md:row-span-2" : ""}`}>
+              <Image
+                src={img.src}
+                alt={t(`gallery.${img.key}`)}
+                width={img.w}
+                height={img.h}
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className={`w-full object-cover transition-transform duration-700 ease-out-soft group-hover:scale-[1.04] ${img.cls}`}
+              />
+              <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/80 to-transparent" />
+              <p className="absolute bottom-5 left-6 font-display text-lg font-semibold text-white">{t(`gallery.${img.key}`)}</p>
+            </RevealItem>
+          ))}
+        </RevealGroup>
+
         <Reveal className="mt-12 flex flex-col items-start justify-between gap-6 rounded-[2rem] bg-white/5 p-7 ring-1 ring-white/10 md:flex-row md:items-center md:p-8">
           <div className="max-w-2xl">
             <h3 className="text-xl font-semibold !text-white">{t("visit_title")}</h3>
