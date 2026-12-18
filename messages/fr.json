@@ -28,11 +28,14 @@
     "hr_services": "Ressources humaines",
     "spaces": "Espaces et accompagnement",
     "contact": "Nous joindre",
-    "phone": "Téléphone",
+    "phone": "Réception (fixe)",
     "email": "E-mail",
     "address": "Adresse",
     "whatsapp": "WhatsApp",
-    "copyright": "© {year} Malaïka Services SARL. Tous droits réservés."
+    "copyright": "© {year} Malaïka Services SARL. Tous droits réservés.",
+    "recruitment": "Candidatures",
+    "mobile": "Portable et WhatsApp",
+    "whatsapp_cta": "Écrire sur WhatsApp"
   },
   "HomePage": {
     "hero": {
@@ -53,7 +56,7 @@
       "description": "Recruter, établir les contrats, gérer la paie et suivre les obligations sociales exigent du temps, de la méthode et des compétences adaptées. Malaïka Services propose aux entreprises un accompagnement modulable pour externaliser tout ou partie de ces fonctions.",
       "description_2": "De l’analyse du besoin au suivi des collaborateurs, nous privilégions une relation accessible, des procédures claires et une information transparente, afin que chaque client puisse avancer avec une meilleure visibilité.",
       "link": "Qui sommes-nous ?",
-      "image_alt": "Une équipe en réunion de travail"
+      "image_alt": "L’équipe Malaïka Services dans ses bureaux à Kinshasa"
     },
     "hr": {
       "title": "Une solution RH adaptée à votre organisation",
@@ -169,7 +172,14 @@
     },
     "visit_title": "Venez voir nos espaces",
     "visit_description": "Prenez rendez-vous pour une visite ou demandez les conditions applicables au coworking, aux bureaux privés, à la location de salle et à la domiciliation.",
-    "visit_cta": "Demander un rendez-vous"
+    "visit_cta": "Demander un rendez-vous",
+    "image_alt": "Postes de travail de l’espace de coworking Malaïka Services",
+    "gallery": {
+      "meeting": "Salle de réunion",
+      "office": "Bureau privé équipé",
+      "lockers": "Casiers sécurisés",
+      "title": "Aperçu de nos espaces"
+    }
   },
   "Audiences": {
     "title": "Ceux que nous accompagnons",
@@ -192,8 +202,9 @@
     },
     "graduates": {
       "title": "Jeunes diplômés et candidats",
-      "description": "Nous facilitons la rencontre entre les entreprises et des candidats préparés aux réalités professionnelles. Vous pouvez soumettre votre candidature pour les opportunités disponibles.",
-      "cta": "Envoyer ma candidature"
+      "description": "Nous facilitons la rencontre entre les entreprises et des candidats préparés aux réalités professionnelles. Pour postuler, envoyez votre CV et votre lettre de motivation à notre équipe recrutement.",
+      "cta": "Envoyer ma candidature",
+      "email_subject": "Candidature spontanée"
     }
   },
   "About": {
@@ -201,7 +212,7 @@
     "lead": "Un partenaire spécialisé dans le recrutement, le placement de personnel et l’externalisation des ressources humaines.",
     "description_1": "Nous accompagnons les entreprises dans la constitution et la gestion d’équipes adaptées à leurs besoins, avec rigueur, proximité et transparence.",
     "description_2": "Notre expertise couvre également la paie, l’administration du personnel et l’accompagnement administratif et fiscal. À travers nos services complémentaires de coworking, de domiciliation et de mise à disposition d’espaces professionnels, nous proposons aux entreprises un accompagnement structuré pour soutenir leur organisation et leur développement.",
-    "image_alt": "Immeuble de bureaux",
+    "image_alt": "Accueil des bureaux de Malaïka Services à Kinshasa",
     "mission": {
       "title": "Notre mission",
       "description": "Aider les entreprises à recruter, administrer et accompagner leurs collaborateurs avec plus de simplicité, de conformité et de transparence, tout en leur permettant de rester concentrées sur leur cœur de métier."
@@ -231,7 +242,8 @@
       "adaptability": {
         "title": "Adaptabilité",
         "description": "Recrutement ponctuel, placement, mise à disposition ou externalisation administrative : la formule est définie selon la situation de l’entreprise et le périmètre convenu."
-      }
+      },
+      "image_alt": "Une conseillère RH de Malaïka Services à son bureau"
     },
     "team": {
       "title": "Équipe dirigeante",
@@ -305,7 +317,7 @@
       "success_title": "Demande envoyée",
       "success": "Merci. Nous avons bien reçu votre message et revenons vers vous rapidement.",
       "error_title": "Envoi impossible",
-      "error": "Votre message n’a pas pu être envoyé. Vérifiez votre connexion et réessayez, ou écrivez-nous directement par e-mail.",
+      "error": "Votre message n’a pas pu être envoyé. Réessayez, ou appelez-nous au +243 85 73 44 884.",
       "dismiss": "Fermer"
     },
     "needs": {
@@ -321,7 +333,6 @@
       "admin_facilitation": "Facilitation administrative",
       "tax": "Accompagnement fiscal",
       "visit": "Visite de nos espaces",
-      "application": "Candidature spontanée",
       "other": "Autre demande"
     },
     "errors": {
@@ -335,11 +346,15 @@
       "message_long": "Le message ne doit pas dépasser 2000 caractères."
     },
     "details_title": "Nos coordonnées",
-    "phone": "Téléphone",
+    "phone": "Réception (fixe)",
     "email": "E-mail",
     "address": "Adresse",
     "whatsapp": "WhatsApp",
     "hours": "Horaires",
-    "map_title": "Nous trouver"
+    "map_title": "Nous trouver",
+    "recruitment": "Candidatures",
+    "recruitment_note": "Candidats : envoyez votre CV à cette adresse.",
+    "mobile": "Portable et WhatsApp",
+    "whatsapp_cta": "Écrire sur WhatsApp"
   }
 }

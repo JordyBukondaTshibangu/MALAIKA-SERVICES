@@ -4,9 +4,11 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useTranslations } from "next-intl";
 
-import { audiences, contactHref } from "@/data/services";
+import { ArrowRight } from "lucide-react";
+
+import { audiences } from "@/data/services";
+import { applicationMailto, siteConfig } from "@/config/site";
 import SectionHeading from "@atoms/section-heading";
-import TextLink from "@atoms/text-link";
 
 // Tabs: pick an audience, the panel swaps to what we do for them.
 export default function Audiences() {
@@ -85,9 +87,16 @@ export default function Audiences() {
               <h3 className="mt-6 text-2xl font-semibold !text-white md:text-3xl">{t(`${current.key}.title`)}</h3>
               <p className="mt-4 max-w-xl text-lg text-white/80">{t(`${current.key}.description`)}</p>
               {current.key === "graduates" && (
-                <TextLink tone="light" href={contactHref("application")} className="mt-6">
-                  {t("graduates.cta")}
-                </TextLink>
+                <div className="mt-6">
+                  <a
+                    href={applicationMailto(t("graduates.email_subject"))}
+                    className="group inline-flex items-center gap-1.5 font-semibold text-white underline decoration-white/25 decoration-2 underline-offset-[6px] transition-colors hover:text-leaf hover:decoration-current"
+                  >
+                    {t("graduates.cta")}
+                    <ArrowRight aria-hidden size={17} className="transition-transform duration-300 group-hover:translate-x-1" />
+                  </a>
+                  <p className="mt-2 text-sm text-white/60">{siteConfig.contact.recruitmentEmail}</p>
+                </div>
               )}
             </motion.div>
           </AnimatePresence>

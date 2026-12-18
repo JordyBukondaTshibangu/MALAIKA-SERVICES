@@ -7,15 +7,19 @@ export const siteConfig = {
   legalName: "Malaïka Services SARL",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.malaikaservices.com",
   contact: {
-    // TODO(client): confirm phone number, e.g. "+243 81 000 0000"
-    phone: "",
-    // TODO(client): confirm WhatsApp number in international format, digits only for the link
-    whatsapp: "",
-    email: "contact@malaikaservices.com",
-    addressLines: ["Boulevard du 30 Juin", "Gombe, Kinshasa", "République Démocratique du Congo"],
+    // Reception landline
+    phone: "+243 85 73 44 884",
+    // Mobile, also used for WhatsApp
+    mobile: "+243 838 000 664",
+    whatsapp: "+243 838 000 664",
+    // General enquiries (contact form replies, footer, contact page)
+    email: "contact@malaika-services.com",
+    // Candidates only: job applications and CVs
+    recruitmentEmail: "recrutement@malaika-services.com",
+    addressLines: ["4, Av des Citronniers/4e étage", "Q/Golf C/Gombe", "Kinshasa/RDC"],
   },
-  // Map pin (Boulevard du 30 Juin, Gombe). Adjust once the exact building is confirmed.
-  map: { lat: -4.3076, lng: 15.3086 },
+  // Map pin: Avenue des Citronniers, Gombe (OpenStreetMap). Nudge to the exact building if needed.
+  map: { lat: -4.3137, lng: 15.2919 },
   // TODO(client): add real profile URLs; empty entries are not rendered.
   social: {
     facebook: "",
@@ -23,6 +27,10 @@ export const siteConfig = {
     linkedin: "",
   },
 } as const;
+
+// Opens the visitor's mail app addressed to the recruitment inbox, with a subject.
+export const applicationMailto = (subject: string) =>
+  `mailto:${siteConfig.contact.recruitmentEmail}?subject=${encodeURIComponent(subject)}`;
 
 export const telHref = (value: string) => `tel:${value.replace(/[^+\d]/g, "")}`;
 export const whatsappHref = (value: string) => `https://wa.me/${value.replace(/\D/g, "")}`;

@@ -28,11 +28,14 @@
     "hr_services": "Human resources",
     "spaces": "Spaces and support",
     "contact": "Reach us",
-    "phone": "Phone",
+    "phone": "Reception (landline)",
     "email": "Email",
     "address": "Address",
     "whatsapp": "WhatsApp",
-    "copyright": "© {year} Malaïka Services SARL. All rights reserved."
+    "copyright": "© {year} Malaïka Services SARL. All rights reserved.",
+    "recruitment": "Applications",
+    "mobile": "Mobile & WhatsApp",
+    "whatsapp_cta": "Message us on WhatsApp"
   },
   "HomePage": {
     "hero": {
@@ -53,7 +56,7 @@
       "description": "Recruiting, drawing up contracts, running payroll and keeping up with social obligations take time, method and the right skills. Malaïka Services offers businesses flexible support to outsource some or all of these functions.",
       "description_2": "From analysing the need to following up with employees, we favour an accessible relationship, clear procedures and transparent information, so every client can move forward with better visibility.",
       "link": "Who we are",
-      "image_alt": "A team in a working meeting"
+      "image_alt": "The Malaïka Services team at its Kinshasa office"
     },
     "hr": {
       "title": "An HR solution that fits your organisation",
@@ -169,7 +172,14 @@
     },
     "visit_title": "Come and see our spaces",
     "visit_description": "Book a visit or ask for the terms for coworking, private offices, room rental and domiciliation.",
-    "visit_cta": "Request an appointment"
+    "visit_cta": "Request an appointment",
+    "image_alt": "Workstations in the Malaïka Services coworking space",
+    "gallery": {
+      "meeting": "Meeting room",
+      "office": "Equipped private office",
+      "lockers": "Secure lockers",
+      "title": "A look at our spaces"
+    }
   },
   "Audiences": {
     "title": "Who we work with",
@@ -192,8 +202,9 @@
     },
     "graduates": {
       "title": "Young graduates and candidates",
-      "description": "We connect businesses with candidates prepared for professional realities. You can apply for the opportunities currently available.",
-      "cta": "Send my application"
+      "description": "We connect businesses with candidates prepared for professional realities. To apply, send your CV and cover letter to our recruitment team.",
+      "cta": "Send my application",
+      "email_subject": "Job application"
     }
   },
   "About": {
@@ -201,7 +212,7 @@
     "lead": "A partner specialised in recruitment, staff placement and human resources outsourcing.",
     "description_1": "We help businesses build and manage teams suited to their needs, with rigour, proximity and transparency.",
     "description_2": "Our expertise also covers payroll, personnel administration and administrative and tax support. Through our complementary coworking, domiciliation and workspace services, we offer businesses structured support for their organisation and growth.",
-    "image_alt": "Office building",
+    "image_alt": "Reception at the Malaïka Services office in Kinshasa",
     "mission": {
       "title": "Our mission",
       "description": "To help businesses recruit, administer and support their employees with more simplicity, compliance and transparency, while letting them stay focused on their core business."
@@ -231,7 +242,8 @@
       "adaptability": {
         "title": "Adaptability",
         "description": "One-off recruitment, placement, secondment or administrative outsourcing: the formula is set according to the company’s situation and the agreed scope."
-      }
+      },
+      "image_alt": "A Malaïka Services HR advisor at her desk"
     },
     "team": {
       "title": "Leadership team",
@@ -305,7 +317,7 @@
       "success_title": "Request sent",
       "success": "Thank you. We’ve received your message and will get back to you shortly.",
       "error_title": "Couldn’t send",
-      "error": "Your message couldn’t be sent. Check your connection and try again, or email us directly.",
+      "error": "Your message couldn’t be sent. Try again, or call us on +243 85 73 44 884.",
       "dismiss": "Close"
     },
     "needs": {
@@ -321,7 +333,6 @@
       "admin_facilitation": "Administrative facilitation",
       "tax": "Tax support",
       "visit": "Visit our spaces",
-      "application": "Job application",
       "other": "Something else"
     },
     "errors": {
@@ -335,11 +346,15 @@
       "message_long": "The message must not exceed 2000 characters."
     },
     "details_title": "Our details",
-    "phone": "Phone",
+    "phone": "Reception (landline)",
     "email": "Email",
     "address": "Address",
     "whatsapp": "WhatsApp",
     "hours": "Hours",
-    "map_title": "Find us"
+    "map_title": "Find us",
+    "recruitment": "Applications",
+    "recruitment_note": "Candidates: send your CV to this address.",
+    "mobile": "Mobile & WhatsApp",
+    "whatsapp_cta": "Message us on WhatsApp"
   }
 }

@@ -1,9 +1,9 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { Facebook, Instagram, Linkedin, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { BriefcaseBusiness, Facebook, Instagram, Linkedin, Mail, MapPin, Phone, Smartphone } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
-import { siteConfig, telHref, whatsappHref } from "@/config/site";
+import { applicationMailto, siteConfig, telHref, whatsappHref } from "@/config/site";
 import { hrServices, spaceServices } from "@/data/services";
 
 export default function Footer() {
@@ -12,6 +12,7 @@ export default function Footer() {
   const hr = useTranslations("HrServices");
   const spaces = useTranslations("Spaces");
   const common = useTranslations("Common");
+  const aud = useTranslations("Audiences.graduates");
   const { contact, social } = siteConfig;
 
   const socials = [
@@ -71,20 +72,39 @@ export default function Footer() {
             <ul className="mt-5 flex flex-col gap-4 text-[0.95rem]">
               {contact.phone && (
                 <li className="flex gap-3">
-                  <Phone size={18} className="mt-1 shrink-0 text-leaf" aria-label={t("phone")} />
-                  <a href={telHref(contact.phone)} className={linkClass}>{contact.phone}</a>
+                  <Phone size={18} className="mt-1 shrink-0 text-leaf" aria-hidden />
+                  <span>
+                    <span className="block text-xs text-white/50">{t("phone")}</span>
+                    <a href={telHref(contact.phone)} className={linkClass}>{contact.phone}</a>
+                  </span>
                 </li>
               )}
-              {contact.whatsapp && (
+              {contact.mobile && (
                 <li className="flex gap-3">
-                  <MessageCircle size={18} className="mt-1 shrink-0 text-leaf" aria-label={t("whatsapp")} />
-                  <a href={whatsappHref(contact.whatsapp)} target="_blank" rel="noopener noreferrer" className={linkClass}>{contact.whatsapp}</a>
+                  <Smartphone size={18} className="mt-1 shrink-0 text-leaf" aria-hidden />
+                  <span>
+                    <span className="block text-xs text-white/50">{t("mobile")}</span>
+                    <a href={telHref(contact.mobile)} className={linkClass}>{contact.mobile}</a>
+                    {contact.whatsapp && (
+                      <a href={whatsappHref(contact.whatsapp)} target="_blank" rel="noopener noreferrer"
+                        className="block text-sm font-semibold text-leaf hover:underline">{t("whatsapp_cta")}</a>
+                    )}
+                  </span>
                 </li>
               )}
               {contact.email && (
                 <li className="flex gap-3">
                   <Mail size={18} className="mt-1 shrink-0 text-leaf" aria-label={t("email")} />
                   <a href={`mailto:${contact.email}`} className={linkClass}>{contact.email}</a>
+                </li>
+              )}
+              {contact.recruitmentEmail && (
+                <li className="flex gap-3">
+                  <BriefcaseBusiness size={18} className="mt-1 shrink-0 text-leaf" aria-hidden />
+                  <span>
+                    <span className="block text-xs text-white/50">{t("recruitment")}</span>
+                    <a href={applicationMailto(aud("email_subject"))} className={`${linkClass} break-all`}>{contact.recruitmentEmail}</a>
+                  </span>
                 </li>
               )}
               <li className="flex gap-3">

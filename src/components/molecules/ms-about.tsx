@@ -16,12 +16,12 @@ export function AboutStory() {
       </Reveal>
       <Reveal delay={0.1} className="relative">
         <Image
-          src="/assets/about-us-gallery-1.jpg"
+          src="/assets/malaika-reception.jpg"
           alt={t("image_alt")}
           width={1920}
-          height={1280}
-          sizes="(min-width: 1024px) 35vw, 100vw"
-          className="aspect-[5/4] w-full rounded-[2rem] object-cover"
+          height={1278}
+          sizes="(min-width: 1024px) 40vw, 100vw"
+          className="aspect-[3/2] w-full rounded-[2rem] object-cover"
         />
         <div aria-hidden className="absolute -bottom-5 -left-5 -z-10 size-36 rounded-[2rem] bg-sky/20" />
       </Reveal>
@@ -58,7 +58,19 @@ export function Values() {
   return (
     <section className="mx-auto max-w-7xl px-5 py-20 md:px-8 lg:py-28">
       <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-        <SectionHeading title={t("title")} className="lg:sticky lg:top-28 lg:self-start" />
+        <div className="lg:sticky lg:top-28 lg:self-start">
+          <SectionHeading title={t("title")} />
+          <Reveal delay={0.1} className="mt-8 lg:mt-10">
+            <Image
+              src="/assets/malaika-equipe-rh.jpg"
+              alt={t("image_alt")}
+              width={1600}
+              height={1068}
+              sizes="(min-width: 1024px) 35vw, 100vw"
+              className="aspect-[4/3] w-full rounded-[2rem] object-cover object-[72%_center] lg:aspect-[4/5]"
+            />
+          </Reveal>
+        </div>
         <dl className="flex flex-col">
           {valueKeys.map((key, i) => (
             <Reveal key={key} delay={i * 0.04} className="grid gap-2 border-t border-line py-7 md:grid-cols-[12rem_1fr] md:gap-8">
