@@ -8,7 +8,7 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.malaikaservices.com",
   contact: {
     // Reception landline
-    phone: "+243 85 73 44 884",
+    phone: "+243 857 344 884",
     // Mobile, also used for WhatsApp
     mobile: "+243 838 000 664",
     whatsapp: "+243 838 000 664",
